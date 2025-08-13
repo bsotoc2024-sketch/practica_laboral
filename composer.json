@@ -1,0 +1,17 @@
+{
+    "name": "nigthmare_sans/practica",
+    "autoload": {
+        "psr-4": {
+            "NigthmareSans\\Practica\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "BayronSoto-19",
+            "email": "b.soto54@alumnos.santotomas.cl"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.0"
+    }
+}
